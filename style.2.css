@@ -1,0 +1,88 @@
+/* تنسيقات عامة */
+body {
+    background-color: #0b0f0b;
+    background-image: linear-gradient(180deg, #0b0f0b 0%, #000000 100%);
+    color: white;
+    font-family: 'Cairo', sans-serif; /* يفضل استخدام خط Cairo للعربي */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.levels-container {
+    width: 100%;
+    max-width: 900px;
+}
+
+.level-section {
+    margin-bottom: 50px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 255, 0, 0.1);
+}
+
+/* عناوين المستويات */
+.level-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    padding-right: 15px;
+    border-right: 5px solid;
+}
+
+.beginner { border-color: #00ff00; color: #00ff00; }
+.intermediate { border-color: #ffff00; color: #ffff00; }
+.above-intermediate { border-color: #ff8000; color: #ff8000; }
+.advanced { border-color: #ff0000; color: #ff0000; }
+.professional { border-color: #bf00ff; color: #bf00ff; }
+.legend { border-color: #ffffff; color: #ffffff; text-shadow: 0 0 15px #fff; }
+
+/* شبكة الأزرار داخل كل مستوى */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.button {
+    width: 100%;
+    padding: 20px;
+    background: transparent;
+    color: white;
+    border: 2px solid inherit; /* بياخد لون الأب */
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+/* تأثير خاص عند الوقوف على زرار الأسطورة */
+.legend .button:hover {
+    background: white;
+    color: black;
+    box-shadow: 0 0 30px white;
+}
+
+/* تعديل الـ Hover العام */
+.button:hover {
+    transform: scale(1.05);
+    border-color: #00ff00;
+    background: rgba(0, 255, 0, 0.1);
+}@media (max-width: 992px) {
+    .levels-container {
+        width: 95%; /* نكبر المساحة شوية عشان الشاشة أصغر */
+    }
+    .gradient-text {
+        font-size: 32px; /* نصغر العنوان شوية */
+    }
+}
+
+/* للشاشات الصغيرة (الموبايلات) */
+@media (max-width: 600px) {
+    body {
+        padding: 10px; /* تقليل المسافات الجانبية */
+    }
+}

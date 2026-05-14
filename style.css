@@ -1,0 +1,73 @@
+body {
+ background-image: radial-gradient(circle 200px at left top, green, rgb(43, 43, 43));
+ color: white;
+} .test {
+    height: 3px;
+    background-color: green;
+    border: none;
+    width: 400px;
+}
+  .gradient-text {
+  background: linear-gradient(to right, green, rgb(2, 204, 2) ); /* الأحمر يبدأ والازرق ينتهي */
+ 
+ -webkit-background-clip: text; /* يخلي التدرج يظهر على النص فقط */
+  -webkit-text-fill-color: transparent; /* يخفي لون النص الأصلي */
+  font-size: 50px;
+  text-align: center;
+}
+  a {
+    color: rgb(0, 110, 0); /* ممكن تغير الأحمر لأي لون تحبه */
+    text-decoration: none; /* ده لإزالة الخط */
+} div.testing {
+    width: 395px;
+    height: 395px;
+    background-image: radial-gradient(circle 200px at left top, green, rgb(19, 19, 19));
+    border-radius: 10px;
+      margin-left: auto;   
+    margin-right: 0;
+    border-bottom: 10px solid green;
+    border-radius: 30px;
+}  li {
+    padding: 5px;
+    font-size: 20px;
+}.buttons-container {
+    display: flex;       /* بيخلي العناصر اللي جواه جنب بعض */
+    gap: 20px;           /* مسافة بين الزرارين */
+    justify-content: center; /* عشان ييجوا في نص الصفحة (اختياري) */
+    margin-top: 20px;    /* مسافة من فوق */
+}
+
+/* تعديل بسيط على الزرار عشان شكله يظبط */
+.button {
+    background-color: green;
+    border-bottom: 5px solid black; /* اختصار للبوردر */
+    border-right: 5px solid green; /* اختصار للبوردر */
+    border-left: 5px solid green; /* اختصار للبوردر */
+    border-top: 5px solid black; /* اختصار للبوردر */
+    border-radius: 30px;
+    color: aliceblue;
+    width: 200px;        /* زودت العرض شوية عشان الكلام يكفي */
+    height: 100px;
+    font-size: 18px;
+    cursor: pointer;     /* عشان يظهر شكل اليد لما تقف عليه */
+} button:hover {
+  background-color:black;
+  transition: 0.4s;
+} li:hover{
+    color: rgb(144, 255, 144);
+    transition: 0.8s;
+}@media (max-width: 992px) {
+    .levels-container {
+        width: 95%; /* نكبر المساحة شوية عشان الشاشة أصغر */
+    }
+    .gradient-text {
+        font-size: 32px; /* نصغر العنوان شوية */
+    }
+}
+
+/* للشاشات الصغيرة (الموبايلات) */
+@media (max-width: 600px) {
+    body {
+        padding: 10px; /* تقليل المسافات الجانبية */
+    }
+}
